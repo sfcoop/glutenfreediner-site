@@ -1,0 +1,7 @@
+# Jekyll config for the public site repo. GitHub Pages builds with
+# Jekyll by default; this config picks a clean theme and sets the
+# site title that appears in the browser tab and page headers.
+
+title: Gluten Free Diner
+description: A free iPhone app for finding gluten-free dining options.
+theme: jekyll-theme-cayman
