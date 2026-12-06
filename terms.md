@@ -15,8 +15,8 @@ These terms govern your use of the Gluten Free Eats iPhone app ("the app"). By u
 
 The app collects restaurant menu information from public sources, mainly the menus and allergen pages restaurants publish on their own websites, and uses automated tools, including AI models, to read them and pick out the dishes a restaurant describes as gluten free. **This information can be wrong, incomplete, or out of date.** Menus change. Kitchens share equipment. Restaurants make mistakes, and so do our tools.
 
-- Items marked **"Labeled"** reflect what a restaurant published on its own menu or allergen documentation at the time we read it. We do not independently check it.
-- Items marked **"Made GF"** reflect a restaurant's published statement that a dish can be prepared gluten free on request. We do not know how the restaurant prepares it.
+- Items marked **"Restaurant says GF"** (counted as "Labeled" on the restaurant page) reflect what a restaurant published on its own menu or allergen documentation at the time we read it. We do not independently check it.
+- Items marked **"Can be made GF"**, or carrying a note on how the dish can be changed (counted as "Made GF"), reflect a restaurant's published statement that a dish can be prepared gluten free on request. We do not know how the restaurant prepares it.
 - The app does not and cannot know a restaurant's current cross-contact practices, fryer sharing, prep procedures, or recipe changes.
 - Nobody working on the app has inspected any kitchen, tested any food, or confirmed any dish with any restaurant.
 
