@@ -6,11 +6,11 @@ permalink: /support/
 
 # Support
 
-**Gluten Free Diner**
+**Gluten Free Eats**
 
 ## Contact
 
-For bug reports, feature requests, data corrections (e.g., "this restaurant closed," "this menu item is actually not GF"), or any other question:
+For bug reports, feature requests, data corrections (e.g., "this restaurant closed," "the menu no longer lists this dish as gluten free"), or any other question:
 
 **Email:** jay.andrew.cooper@gmail.com
 
@@ -27,17 +27,26 @@ A few things that help us fix issues faster:
 
 ## Common questions
 
+### "Where does the information come from?"
+From the menus and allergen pages restaurants publish on their own websites. The app shows what the restaurant wrote and links to the source. We do not inspect kitchens or confirm dishes with restaurants, and menus change, so always confirm with the staff before you order. See the [Terms of Service](../terms/) and [Data sources and credits](../data/).
+
+### "Do I need an account?"
+No. You can browse the map, lists, dish search and restaurant pages without signing in. An account is only needed to save places or send a report from inside the app.
+
 ### "This restaurant is closed / has wrong info"
-Send us the restaurant name and what's wrong. We'll update the database.
+Use **Report an issue** on the restaurant's page in the app, or email us the restaurant name and what's wrong. We'll update the database.
 
 ### "This item isn't actually gluten-free"
-Items marked "Probable GF" are our AI's best guess based on ingredients — always double-check with the restaurant. If you've confirmed an item is unsafe (or the restaurant clarified), email us and we'll correct it.
+Listings repeat what the restaurant's menu said when we last read it; the menu may have changed or we may have read it wrongly. Please tell us with **Report an issue** in the app or by email, and we'll correct it. Whatever the app shows, check with the restaurant before ordering.
 
 ### "I want to delete my account"
-Email us from the address on your account and we'll delete your data. (An in-app delete button is on the roadmap.)
+In the app: **Profile > Delete account**. This removes your account, your profile and your saved places, and deletes your reports or removes their link to you. If you can't get into the app, email us from the address on your account and we'll delete it for you.
+
+### "Are there reviews?"
+Not in this version. The app has no public reviews, ratings or profiles.
 
 ### "The map has no restaurants"
-Make sure location permission is enabled (Settings → Privacy & Security → Location Services → Gluten Free Diner). The current beta covers Marin County, California — other regions will be added over time.
+Make sure location permission is enabled (Settings → Privacy & Security → Location Services → Gluten Free Eats). The app currently covers San Francisco and Marin County, California — other regions may be added over time.
 
 ## Privacy
 
