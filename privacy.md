@@ -40,7 +40,7 @@ Browsing the map, lists, dish search and restaurant pages needs no sign-in, and 
 - **How long:** While it is useful for correcting our data. When you delete your account, your reports are deleted or no longer linked to you.
 
 ### Searches
-- **What:** The words you type into dish search are sent to our backend to return results. They can appear in the technical logs described below. We do not build a search history or a profile from them.
+- **What:** The words you type into dish search are sent to our backend to return results. They can appear in the technical logs described below. We do not build a search history or a profile from them. To keep results local, a dish search also names the restaurants near the place you are searching around, so a search request shows roughly which area you are looking in. Your coordinates are not sent.
 
 ### Technical logs
 - **What:** Basic server logs (timestamp, endpoint, IP address) when the app contacts our backend.
