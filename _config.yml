@@ -2,6 +2,6 @@
 # Jekyll by default; this config picks a clean theme and sets the
 # site title that appears in the browser tab and page headers.
 
-title: Gluten Free Diner
-description: A free iPhone app for finding gluten-free dining options.
+title: Gluten Free Eats
+description: A free iPhone app that shows what restaurants' own menus say is gluten free.
 theme: jekyll-theme-cayman
